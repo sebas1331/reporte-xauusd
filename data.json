@@ -1,14 +1,14 @@
 {
  "version": 1,
  "semana": {
-  "lunes": "2026-11-23",
-  "viernes": "2026-11-27",
-  "texto": "23 de noviembre – 27 de noviembre de 2026"
+  "lunes": "2026-11-30",
+  "viernes": "2026-12-04",
+  "texto": "30 de noviembre – 4 de diciembre de 2026"
  },
  "fuente": "Futuros del oro GC (Yahoo). Suelen cotizar unos dólares por encima del spot de tu bróker",
- "ref": 3605.199951171875,
- "atr": 110.40713936941964,
- "rango_semanal": 218.180078125,
+ "ref": 3691.89990234375,
+ "atr": 123.11427525111607,
+ "rango_semanal": 232.140087890625,
  "sesgo": {
   "texto": "Ligeramente bajista",
   "dir": "down",
@@ -19,7 +19,7 @@
    {
     "k": "Precio vs media de 20 días",
     "v": -1,
-    "d": "3.605 frente a 3.920"
+    "d": "3.692 frente a 3.841"
    },
    {
     "k": "Media de 20 vs media de 50",
@@ -28,67 +28,79 @@
    },
    {
     "k": "Semana anterior del oro",
-    "v": -1,
-    "d": "-7,2 %"
+    "v": 1,
+    "d": "+5,0 %"
    },
    {
     "k": "Dólar (DXY) en la semana",
     "v": -1,
-    "d": "103,74 (+0,32 %)"
+    "d": "104,17 (+0,34 %)"
    },
    {
     "k": "Bono 10 años EE. UU.",
-    "v": 1,
-    "d": "4,91 % (-24 pb)"
+    "v": 0,
+    "d": "4,94 % (+2 pb)"
    },
    {
     "k": "Petróleo Brent (vía inflación)",
-    "v": 1,
-    "d": "89,8 $ (-6,3 %)"
+    "v": 0,
+    "d": "91,1 $ (-1,6 %)"
    }
   ]
  },
  "macro": {
   "dxy": {
-   "v": 103.73799896240234,
-   "ch": 0.3171794687917062
+   "v": 104.16699981689453,
+   "ch": 0.3438996885625434
   },
   "tnx": {
-   "v": 4.9120001792907715,
-   "bp": -24.199962615966797
+   "v": 4.935999870300293,
+   "bp": 2.3999691009521484
   },
   "brent": {
-   "v": 89.76000213623047,
-   "ch": -6.343900703235327
+   "v": 91.0999984741211,
+   "ch": -1.5879887928586855
   },
   "oro": {
-   "v": 3605.199951171875,
-   "ch": -7.233103314835743
+   "v": 3691.89990234375,
+   "ch": 5.020765912928593
   }
  },
  "niveles": [
   {
-   "lo": 3903,
-   "hi": 3903,
-   "mid": 3902.6,
-   "score": 5.5,
-   "motivo": "Máximo de la semana anterior · Número redondo",
+   "lo": 3989.1,
+   "hi": 4000.0,
+   "mid": 3994.3,
+   "score": 7.0,
+   "motivo": "Mínimo de swing del 23/10 · Mínimo de swing del 29/07 · Número redondo",
    "tipo": "r",
    "alcanzable": false,
-   "fuerza": 2,
+   "fuerza": 3,
    "tag": "Resistencia mayor",
    "tocado": false
   },
   {
-   "lo": 3850.0,
-   "hi": 3856.7,
-   "mid": 3854.5,
-   "score": 3.5,
-   "motivo": "Mínimo de hace dos semanas · Número redondo",
+   "lo": 3902,
+   "hi": 3902,
+   "mid": 3902.2,
+   "score": 4.5,
+   "motivo": "Número redondo · Máximo de hace dos semanas",
    "tipo": "r",
-   "alcanzable": false,
-   "fuerza": 1,
+   "alcanzable": true,
+   "fuerza": 2,
    "tag": "Resistencia",
+   "tocado": false
+  },
+  {
+   "lo": 3731,
+   "hi": 3731,
+   "mid": 3731.3,
+   "score": 3.0,
+   "motivo": "Máximo de la semana anterior",
+   "tipo": "r",
+   "alcanzable": true,
+   "fuerza": 1,
+   "tag": "Resistencia inmediata",
    "tocado": false
   },
   {
@@ -97,45 +109,33 @@
    "mid": 3650.0,
    "score": 1.0,
    "motivo": "Número redondo",
-   "tipo": "r",
-   "alcanzable": true,
-   "fuerza": 1,
-   "tag": "Resistencia inmediata",
-   "tocado": true
-  },
-  {
-   "lo": 3550,
-   "hi": 3550,
-   "mid": 3550.0,
-   "score": 1.0,
-   "motivo": "Número redondo",
    "tipo": "s",
    "alcanzable": true,
    "fuerza": 1,
    "tag": "Soporte inmediato",
-   "tocado": true
+   "tocado": false
   },
   {
-   "lo": 3502,
-   "hi": 3502,
-   "mid": 3502.1,
-   "score": 8.0,
-   "motivo": "Mínimo de la semana anterior · Número redondo · Mínimo del último mes",
+   "lo": 3501,
+   "hi": 3501,
+   "mid": 3501.4,
+   "score": 4.5,
+   "motivo": "Número redondo · Mínimo de hace dos semanas",
    "tipo": "s",
    "alcanzable": true,
-   "fuerza": 3,
+   "fuerza": 2,
    "tag": "Soporte",
-   "tocado": true
+   "tocado": false
   },
   {
-   "lo": 3400,
-   "hi": 3400,
-   "mid": 3400.0,
-   "score": 2.0,
-   "motivo": "Número redondo",
+   "lo": 3425,
+   "hi": 3425,
+   "mid": 3425.2,
+   "score": 5.5,
+   "motivo": "Mínimo de la semana anterior · Mínimo del último mes",
    "tipo": "s",
-   "alcanzable": true,
-   "fuerza": 1,
+   "alcanzable": false,
+   "fuerza": 2,
    "tag": "Soporte mayor",
    "tocado": false
   }
@@ -143,86 +143,82 @@
  "recap": {
   "items": [
    {
-    "d": "Lun 16",
-    "t": "Cierre 3.853,0 (-0,86 %). Rango 3.835 – 3.904."
+    "d": "Lun 23",
+    "t": "Cierre 3.651,4 (+3,87 %). Rango 3.552 – 3.691."
    },
    {
-    "d": "Mar 17",
-    "t": "Cierre 3.864,2 (+0,29 %). Rango 3.839 – 3.894."
+    "d": "Mar 24",
+    "t": "Cierre 3.561,9 (-2,45 %). Rango 3.545 – 3.677."
    },
    {
-    "d": "Mié 18",
-    "t": "Cierre 3.741,9 (-3,16 %). Rango 3.722 – 3.859."
+    "d": "Mié 25",
+    "t": "Cierre 3.535,8 (-0,73 %). Rango 3.425 – 3.589."
    },
    {
-    "d": "Jue 19",
-    "t": "Cierre 3.685,5 (-1,51 %). Rango 3.621 – 3.760."
+    "d": "Vie 27",
+    "t": "Cierre 3.639,6 (+2,94 %). Rango 3.550 – 3.684."
    },
    {
-    "d": "Vie 20",
-    "t": "Cierre 3.515,4 (-4,62 %). Rango 3.503 – 3.638."
-   },
-   {
-    "d": "Dom 22",
-    "t": "Cierre 3.605,2 (+2,55 %). Rango 3.552 – 3.629."
+    "d": "Dom 29",
+    "t": "Cierre 3.691,9 (+1,44 %). Rango 3.676 – 3.731."
    }
   ],
-  "cierre": 3605.199951171875,
-  "max": 3904.300048828125,
-  "min": 3502.89990234375,
-  "cambio": -7.233103314835743,
-  "veredicto": "El sesgo anterior era bajista. La semana cerró -7,23 %, así que el sesgo acertó en dirección. Niveles alcanzados: 3.850 – 3.857, 3.800, 3.700.",
+  "cierre": 3691.89990234375,
+  "max": 3731.300048828125,
+  "min": 3425.199951171875,
+  "cambio": 5.020765912928593,
+  "veredicto": "El sesgo anterior era ligeramente bajista. La semana cerró +5,02 %, así que el sesgo no acertó en dirección. Niveles alcanzados: 3.650, 3.550, 3.502.",
   "niveles": [
    {
-    "txt": "4.143 – 4.171",
-    "tipo": "r",
-    "tocado": false
-   },
-   {
-    "txt": "4.091 – 4.100",
-    "tipo": "r",
-    "tocado": false
-   },
-   {
-    "txt": "3.950 – 3.963",
+    "txt": "3.903",
     "tipo": "r",
     "tocado": false
    },
    {
     "txt": "3.850 – 3.857",
+    "tipo": "r",
+    "tocado": false
+   },
+   {
+    "txt": "3.650",
+    "tipo": "r",
+    "tocado": true
+   },
+   {
+    "txt": "3.550",
     "tipo": "s",
     "tocado": true
    },
    {
-    "txt": "3.800",
+    "txt": "3.502",
     "tipo": "s",
     "tocado": true
    },
    {
-    "txt": "3.700",
+    "txt": "3.400",
     "tipo": "s",
-    "tocado": true
+    "tocado": false
    }
   ],
-  "acierto": true
+  "acierto": false
  },
  "_prev_report": {
   "semana": {
-   "lunes": "2026-11-16",
-   "viernes": "2026-11-20",
-   "texto": "16 de noviembre – 20 de noviembre de 2026"
+   "lunes": "2026-11-23",
+   "viernes": "2026-11-27",
+   "texto": "23 de noviembre – 27 de noviembre de 2026"
   },
   "sesgo": {
-   "texto": "Bajista",
+   "texto": "Ligeramente bajista",
    "dir": "down",
-   "conviccion": "media",
-   "puntos": -4,
+   "conviccion": "baja",
+   "puntos": -2,
    "max": 6,
    "factores": [
     {
      "k": "Precio vs media de 20 días",
      "v": -1,
-     "d": "3.874 frente a 4.021"
+     "d": "3.605 frente a 3.920"
     },
     {
      "k": "Media de 20 vs media de 50",
@@ -232,185 +228,220 @@
     {
      "k": "Semana anterior del oro",
      "v": -1,
-     "d": "-4,9 %"
+     "d": "-7,2 %"
     },
     {
      "k": "Dólar (DXY) en la semana",
      "v": -1,
-     "d": "103,43 (+1,11 %)"
+     "d": "103,74 (+0,32 %)"
     },
     {
      "k": "Bono 10 años EE. UU.",
-     "v": -1,
-     "d": "5,15 % (+29 pb)"
+     "v": 1,
+     "d": "4,91 % (-24 pb)"
     },
     {
      "k": "Petróleo Brent (vía inflación)",
      "v": 1,
-     "d": "95,2 $ (-3,2 %)"
+     "d": "89,8 $ (-6,3 %)"
     }
    ]
   },
   "niveles": [
    {
-    "lo": 4143.1,
-    "hi": 4171.4,
-    "mid": 4156.6,
-    "score": 14.5,
-    "motivo": "Máximo de la semana anterior · Mínimo de swing del 28/09 · Máximo de hace dos semanas",
+    "lo": 3903,
+    "hi": 3903,
+    "mid": 3902.6,
+    "score": 5.5,
+    "motivo": "Máximo de la semana anterior · Número redondo",
     "tipo": "r",
     "alcanzable": false,
-    "fuerza": 3,
+    "fuerza": 2,
     "tag": "Resistencia mayor",
-    "tocado": false
-   },
-   {
-    "lo": 4091.2,
-    "hi": 4100.0,
-    "mid": 4095.9,
-    "score": 9.5,
-    "motivo": "Mínimo de swing del 07/10 · Mínimo de swing del 14/10 · Máximo de swing del 28/10",
-    "tipo": "r",
-    "alcanzable": false,
-    "fuerza": 3,
-    "tag": "Resistencia",
-    "tocado": false
-   },
-   {
-    "lo": 3950.0,
-    "hi": 3963.0,
-    "mid": 3958.7,
-    "score": 3.5,
-    "motivo": "Mínimo de swing del 17/07 · Número redondo",
-    "tipo": "r",
-    "alcanzable": true,
-    "fuerza": 1,
-    "tag": "Resistencia inmediata",
     "tocado": false
    },
    {
     "lo": 3850.0,
     "hi": 3856.7,
-    "mid": 3855.6,
-    "score": 7.0,
-    "motivo": "Mínimo de la semana anterior · Mínimo del último mes · Número redondo",
-    "tipo": "s",
+    "mid": 3854.5,
+    "score": 3.5,
+    "motivo": "Mínimo de hace dos semanas · Número redondo",
+    "tipo": "r",
+    "alcanzable": false,
+    "fuerza": 1,
+    "tag": "Resistencia",
+    "tocado": false
+   },
+   {
+    "lo": 3650,
+    "hi": 3650,
+    "mid": 3650.0,
+    "score": 1.0,
+    "motivo": "Número redondo",
+    "tipo": "r",
     "alcanzable": true,
-    "fuerza": 3,
-    "tag": "Soporte inmediato",
+    "fuerza": 1,
+    "tag": "Resistencia inmediata",
     "tocado": true
    },
    {
-    "lo": 3800,
-    "hi": 3800,
-    "mid": 3800.0,
-    "score": 2.0,
+    "lo": 3550,
+    "hi": 3550,
+    "mid": 3550.0,
+    "score": 1.0,
     "motivo": "Número redondo",
     "tipo": "s",
     "alcanzable": true,
     "fuerza": 1,
+    "tag": "Soporte inmediato",
+    "tocado": true
+   },
+   {
+    "lo": 3502,
+    "hi": 3502,
+    "mid": 3502.1,
+    "score": 8.0,
+    "motivo": "Mínimo de la semana anterior · Número redondo · Mínimo del último mes",
+    "tipo": "s",
+    "alcanzable": true,
+    "fuerza": 3,
     "tag": "Soporte",
     "tocado": true
    },
    {
-    "lo": 3700,
-    "hi": 3700,
-    "mid": 3700.0,
+    "lo": 3400,
+    "hi": 3400,
+    "mid": 3400.0,
     "score": 2.0,
     "motivo": "Número redondo",
     "tipo": "s",
     "alcanzable": true,
     "fuerza": 1,
     "tag": "Soporte mayor",
-    "tocado": true
+    "tocado": false
    }
   ]
  },
  "calendario": [
   {
-   "fecha": "2026-11-23",
-   "dia": "Lunes 23",
+   "fecha": "2026-11-30",
+   "dia": "Lunes 30",
    "corto": "Lun",
+   "imp": 3,
+   "titulo": "GDP m/m (Canadá)",
+   "eventos": [
+    {
+     "hora": "08:30",
+     "pais": "Canadá",
+     "dato": "GDP m/m (Canadá)",
+     "imp": 3,
+     "prev": "-0,1%",
+     "ant": "0,0%",
+     "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
+     "usd": false,
+     "signo": 0
+    }
+   ],
+   "mejor": "Dólar y rendimientos a la baja, petróleo cediendo.",
+   "peor": "Dólar y rendimientos al alza, petróleo subiendo.",
+   "regla": "Día de contexto: el precio lo mueven el dólar, los rendimientos, el petróleo y los titulares."
+  },
+  {
+   "fecha": "2026-12-01",
+   "dia": "Martes 1",
+   "corto": "Mar",
+   "imp": 3,
+   "titulo": "Habla RBA Gov Bullock (Australia) y GDP q/q (Australia)",
+   "eventos": [
+    {
+     "hora": "03:15",
+     "pais": "Australia",
+     "dato": "Habla RBA Gov Bullock (Australia)",
+     "imp": 3,
+     "prev": "",
+     "ant": "",
+     "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
+     "usd": false,
+     "signo": 0
+    },
+    {
+     "hora": "10:00",
+     "pais": "EE. UU.",
+     "dato": "ISM manufacturero",
+     "imp": 2,
+     "prev": "55,2",
+     "ant": "55,5",
+     "lectura": "Por encima de 55,2: negativo para el oro. Por debajo: favorable.",
+     "usd": true,
+     "signo": -1
+    },
+    {
+     "hora": "10:00",
+     "pais": "EE. UU.",
+     "dato": "Vacantes JOLTS",
+     "imp": 2,
+     "prev": "7,49M",
+     "ant": "7,52M",
+     "lectura": "Por encima de 7,49M: negativo para el oro. Por debajo: favorable.",
+     "usd": true,
+     "signo": -1
+    },
+    {
+     "hora": "19:30",
+     "pais": "Australia",
+     "dato": "GDP q/q (Australia)",
+     "imp": 3,
+     "prev": "0,5%",
+     "ant": "0,4%",
+     "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
+     "usd": false,
+     "signo": 0
+    }
+   ],
+   "mejor": "Dólar y rendimientos a la baja, petróleo cediendo.",
+   "peor": "Dólar y rendimientos al alza, petróleo subiendo.",
+   "regla": "Día de contexto: el precio lo mueven el dólar, los rendimientos, el petróleo y los titulares."
+  },
+  {
+   "fecha": "2026-12-02",
+   "dia": "Miércoles 2",
+   "corto": "Mié",
+   "imp": 3,
+   "titulo": "IPC m/m (Suiza)",
+   "eventos": [
+    {
+     "hora": "02:30",
+     "pais": "Suiza",
+     "dato": "IPC m/m (Suiza)",
+     "imp": 3,
+     "prev": "-0,3%",
+     "ant": "0,2%",
+     "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
+     "usd": false,
+     "signo": 0
+    }
+   ],
+   "mejor": "Dólar y rendimientos a la baja, petróleo cediendo.",
+   "peor": "Dólar y rendimientos al alza, petróleo subiendo.",
+   "regla": "Día de contexto: el precio lo mueven el dólar, los rendimientos, el petróleo y los titulares."
+  },
+  {
+   "fecha": "2026-12-03",
+   "dia": "Jueves 3",
+   "corto": "Jue",
    "imp": 2,
    "titulo": "Datos secundarios",
    "eventos": [
     {
-     "hora": "09:45",
-     "pais": "EE. UU.",
-     "dato": "PMI manufacturero preliminar",
-     "imp": 2,
-     "prev": "54,5",
-     "ant": "56,0",
-     "lectura": "Por encima de 54,5: negativo para el oro. Por debajo: favorable.",
-     "usd": true,
-     "signo": -1
-    },
-    {
-     "hora": "09:45",
-     "pais": "EE. UU.",
-     "dato": "PMI servicios preliminar",
-     "imp": 2,
-     "prev": "55,6",
-     "ant": "57,9",
-     "lectura": "Por encima de 55,6: negativo para el oro. Por debajo: favorable.",
-     "usd": true,
-     "signo": -1
-    }
-   ],
-   "mejor": "Dólar y rendimientos a la baja, petróleo cediendo.",
-   "peor": "Dólar y rendimientos al alza, petróleo subiendo.",
-   "regla": "Día de contexto: el precio lo mueven el dólar, los rendimientos, el petróleo y los titulares."
-  },
-  {
-   "fecha": "2026-11-24",
-   "dia": "Martes 24",
-   "corto": "Mar",
-   "imp": 3,
-   "titulo": "IPC m/m (Australia) y IPC a/a (Australia) y Trimmed Mean CPI m/m (Australia)",
-   "eventos": [
-    {
      "hora": "10:00",
      "pais": "EE. UU.",
-     "dato": "Confianza del consumidor (CB)",
+     "dato": "ISM servicios",
      "imp": 2,
-     "prev": "92,4",
-     "ant": "91,7",
-     "lectura": "Por encima de 92,4: negativo para el oro. Por debajo: favorable.",
+     "prev": "54,6",
+     "ant": "54,5",
+     "lectura": "Por encima de 54,6: negativo para el oro. Por debajo: favorable.",
      "usd": true,
      "signo": -1
-    },
-    {
-     "hora": "19:30",
-     "pais": "Australia",
-     "dato": "IPC m/m (Australia)",
-     "imp": 3,
-     "prev": "0,4%",
-     "ant": "0,8%",
-     "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
-     "usd": false,
-     "signo": 0
-    },
-    {
-     "hora": "19:30",
-     "pais": "Australia",
-     "dato": "IPC a/a (Australia)",
-     "imp": 3,
-     "prev": "4,7%",
-     "ant": "4,3%",
-     "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
-     "usd": false,
-     "signo": 0
-    },
-    {
-     "hora": "19:30",
-     "pais": "Australia",
-     "dato": "Trimmed Mean CPI m/m (Australia)",
-     "imp": 3,
-     "prev": "0,3%",
-     "ant": "0,3%",
-     "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
-     "usd": false,
-     "signo": 0
     }
    ],
    "mejor": "Dólar y rendimientos a la baja, petróleo cediendo.",
@@ -418,19 +449,41 @@
    "regla": "Día de contexto: el precio lo mueven el dólar, los rendimientos, el petróleo y los titulares."
   },
   {
-   "fecha": "2026-11-25",
-   "dia": "Miércoles 25",
-   "corto": "Mié",
+   "fecha": "2026-12-04",
+   "dia": "Viernes 4",
+   "corto": "Vie",
    "imp": 3,
-   "titulo": "PCE subyacente m/m y PIB preliminar t/t",
+   "titulo": "Nóminas no agrícolas y Tasa de desempleo",
    "eventos": [
     {
      "hora": "08:30",
+     "pais": "Canadá",
+     "dato": "Employment Change (Canadá)",
+     "imp": 3,
+     "prev": "20,3K",
+     "ant": "-4,7K",
+     "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
+     "usd": false,
+     "signo": 0
+    },
+    {
+     "hora": "08:30",
+     "pais": "Canadá",
+     "dato": "Tasa de desempleo (Canadá)",
+     "imp": 3,
+     "prev": "6,7%",
+     "ant": "6,7%",
+     "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
+     "usd": false,
+     "signo": 0
+    },
+    {
+     "hora": "08:30",
      "pais": "EE. UU.",
-     "dato": "PCE subyacente m/m",
+     "dato": "Salario por hora m/m",
      "imp": 3,
      "prev": "0,3%",
-     "ant": "0,3%",
+     "ant": "0,4%",
      "lectura": "Por encima de 0,3%: negativo para el oro. Por debajo: favorable.",
      "usd": true,
      "signo": -1
@@ -438,73 +491,60 @@
     {
      "hora": "08:30",
      "pais": "EE. UU.",
-     "dato": "PIB preliminar t/t",
+     "dato": "Nóminas no agrícolas",
      "imp": 3,
-     "prev": "3,5%",
-     "ant": "3,4%",
-     "lectura": "Por encima de 3,5%: negativo para el oro. Por debajo: favorable.",
+     "prev": "92K",
+     "ant": "165K",
+     "lectura": "Por encima de 92K: negativo para el oro. Por debajo: favorable.",
      "usd": true,
      "signo": -1
     },
     {
      "hora": "08:30",
      "pais": "EE. UU.",
-     "dato": "Prelim GDP Price Index q/q",
+     "dato": "Tasa de desempleo",
+     "imp": 3,
+     "prev": "4,1%",
+     "ant": "4,1%",
+     "lectura": "Por encima de 4,1%: favorable para el oro. Por debajo: negativo.",
+     "usd": true,
+     "signo": 1
+    },
+    {
+     "hora": "10:00",
+     "pais": "EE. UU.",
+     "dato": "Confianza Michigan (prelim.)",
      "imp": 2,
-     "prev": "2,3%",
-     "ant": "2,3%",
-     "lectura": "Por encima de 2,3%: negativo para el oro. Por debajo: favorable.",
+     "prev": "53,1",
+     "ant": "51,0",
+     "lectura": "Por encima de 53,1: negativo para el oro. Por debajo: favorable.",
+     "usd": true,
+     "signo": -1
+    },
+    {
+     "hora": "10:00",
+     "pais": "EE. UU.",
+     "dato": "Expectativas de inflación Michigan (prelim.)",
+     "imp": 2,
+     "prev": "",
+     "ant": "4,3%",
+     "lectura": "Sin previsión publicada. Por encima de el dato anterior (4,3%): negativo para el oro. Por debajo: favorable.",
      "usd": true,
      "signo": -1
     }
    ],
-   "mejor": "PCE subyacente m/m por debajo de 0,3%; PIB preliminar t/t por debajo de 3,5%",
-   "peor": "PCE subyacente m/m por encima de 0,3%; PIB preliminar t/t por encima de 3,5%",
-   "regla": "Si salen mixtos, manda PCE subyacente m/m. Después, confirma con la reacción del dólar y del bono a 10 años."
-  },
-  {
-   "fecha": "2026-11-26",
-   "dia": "Jueves 26",
-   "corto": "Jue",
-   "imp": 0,
-   "titulo": "Datos secundarios",
-   "eventos": [
-    {
-     "hora": "Todo el día",
-     "pais": "EE. UU.",
-     "dato": "Festivo en EE. UU.",
-     "imp": 0,
-     "prev": "",
-     "ant": "",
-     "lectura": "Menos liquidez: movimientos más irregulares.",
-     "usd": false,
-     "signo": 0
-    }
-   ],
-   "mejor": "Dólar y rendimientos a la baja, petróleo cediendo.",
-   "peor": "Dólar y rendimientos al alza, petróleo subiendo.",
-   "regla": "Día de contexto: el precio lo mueven el dólar, los rendimientos, el petróleo y los titulares."
-  },
-  {
-   "fecha": "2026-11-27",
-   "dia": "Viernes 27",
-   "corto": "Vie",
-   "imp": 0,
-   "titulo": "Sin datos relevantes",
-   "eventos": [],
-   "mejor": "Dólar y rendimientos a la baja, petróleo cediendo.",
-   "peor": "Dólar y rendimientos al alza, petróleo subiendo.",
-   "regla": "Día de contexto: el precio lo mueven el dólar, los rendimientos, el petróleo y los titulares."
+   "mejor": "Salario por hora m/m por debajo de 0,3%; Nóminas no agrícolas por debajo de 92K; Tasa de desempleo por encima de 4,1%",
+   "peor": "Salario por hora m/m por encima de 0,3%; Nóminas no agrícolas por encima de 92K; Tasa de desempleo por debajo de 4,1%",
+   "regla": "Si salen mixtos, manda Nóminas no agrícolas. Después, confirma con la reacción del dólar y del bono a 10 años."
   }
  ],
  "calendario_ok": true,
  "vivo": {
-  "precio": 3668.5,
-  "fecha": "2026-11-27",
-  "semana_max": 3711.89990234375,
-  "semana_min": 3425.199951171875,
-  "semana_apertura": 3570.5
+  "precio": 3691.89990234375,
+  "fecha": "2026-11-29",
+  "semana_max": null,
+  "semana_min": null
  },
- "generado": "2026-11-27T22:23-05:00",
- "modo": "diario"
+ "generado": "2026-11-29T22:01-05:00",
+ "modo": "semanal"
 }
