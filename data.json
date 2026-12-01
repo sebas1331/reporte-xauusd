@@ -113,7 +113,7 @@
    "alcanzable": true,
    "fuerza": 1,
    "tag": "Soporte inmediato",
-   "tocado": false
+   "tocado": true
   },
   {
    "lo": 3501,
@@ -369,9 +369,9 @@
      "pais": "EE. UU.",
      "dato": "ISM manufacturero",
      "imp": 2,
-     "prev": "55,2",
+     "prev": "55,0",
      "ant": "55,5",
-     "lectura": "Por encima de 55,2: negativo para el oro. Por debajo: favorable.",
+     "lectura": "Por encima de 55,0: negativo para el oro. Por debajo: favorable.",
      "usd": true,
      "signo": -1
     },
@@ -380,9 +380,9 @@
      "pais": "EE. UU.",
      "dato": "Vacantes JOLTS",
      "imp": 2,
-     "prev": "7,49M",
+     "prev": "7,44M",
      "ant": "7,52M",
-     "lectura": "Por encima de 7,49M: negativo para el oro. Por debajo: favorable.",
+     "lectura": "Por encima de 7,44M: negativo para el oro. Por debajo: favorable.",
      "usd": true,
      "signo": -1
     },
@@ -414,7 +414,7 @@
      "pais": "Suiza",
      "dato": "IPC m/m (Suiza)",
      "imp": 3,
-     "prev": "-0,3%",
+     "prev": "-0,2%",
      "ant": "0,2%",
      "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
      "usd": false,
@@ -460,7 +460,7 @@
      "pais": "Canadá",
      "dato": "Employment Change (Canadá)",
      "imp": 3,
-     "prev": "20,3K",
+     "prev": "19,2K",
      "ant": "-4,7K",
      "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
      "usd": false,
@@ -493,9 +493,9 @@
      "pais": "EE. UU.",
      "dato": "Nóminas no agrícolas",
      "imp": 3,
-     "prev": "92K",
+     "prev": "94K",
      "ant": "165K",
-     "lectura": "Por encima de 92K: negativo para el oro. Por debajo: favorable.",
+     "lectura": "Por encima de 94K: negativo para el oro. Por debajo: favorable.",
      "usd": true,
      "signo": -1
     },
@@ -515,9 +515,9 @@
      "pais": "EE. UU.",
      "dato": "Confianza Michigan (prelim.)",
      "imp": 2,
-     "prev": "53,1",
+     "prev": "53,4",
      "ant": "51,0",
-     "lectura": "Por encima de 53,1: negativo para el oro. Por debajo: favorable.",
+     "lectura": "Por encima de 53,4: negativo para el oro. Por debajo: favorable.",
      "usd": true,
      "signo": -1
     },
@@ -533,18 +533,19 @@
      "signo": -1
     }
    ],
-   "mejor": "Salario por hora m/m por debajo de 0,3%; Nóminas no agrícolas por debajo de 92K; Tasa de desempleo por encima de 4,1%",
-   "peor": "Salario por hora m/m por encima de 0,3%; Nóminas no agrícolas por encima de 92K; Tasa de desempleo por debajo de 4,1%",
+   "mejor": "Salario por hora m/m por debajo de 0,3%; Nóminas no agrícolas por debajo de 94K; Tasa de desempleo por encima de 4,1%",
+   "peor": "Salario por hora m/m por encima de 0,3%; Nóminas no agrícolas por encima de 94K; Tasa de desempleo por debajo de 4,1%",
    "regla": "Si salen mixtos, manda Nóminas no agrícolas. Después, confirma con la reacción del dólar y del bono a 10 años."
   }
  ],
  "calendario_ok": true,
  "vivo": {
-  "precio": 3691.89990234375,
-  "fecha": "2026-11-29",
-  "semana_max": null,
-  "semana_min": null
+  "precio": 3636.199951171875,
+  "fecha": "2026-11-30",
+  "semana_max": 3661.39990234375,
+  "semana_min": 3630.60009765625,
+  "semana_apertura": 3653.0
  },
- "generado": "2026-11-29T22:01-05:00",
- "modo": "semanal"
+ "generado": "2026-11-30T20:08-05:00",
+ "modo": "diario"
 }
