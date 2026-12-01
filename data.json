@@ -101,7 +101,7 @@
    "alcanzable": true,
    "fuerza": 1,
    "tag": "Resistencia inmediata",
-   "tocado": false
+   "tocado": true
   },
   {
    "lo": 3650,
@@ -540,12 +540,12 @@
  ],
  "calendario_ok": true,
  "vivo": {
-  "precio": 3636.199951171875,
-  "fecha": "2026-11-30",
-  "semana_max": 3661.39990234375,
-  "semana_min": 3630.60009765625,
-  "semana_apertura": 3653.0
+  "precio": 3676.10009765625,
+  "fecha": "2026-12-01",
+  "semana_max": 3731.300048828125,
+  "semana_min": 3613.10009765625,
+  "semana_apertura": 3684.10009765625
  },
- "generado": "2026-11-30T20:08-05:00",
+ "generado": "2026-12-01T05:01-05:00",
  "modo": "diario"
 }
