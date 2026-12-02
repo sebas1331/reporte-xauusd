@@ -493,9 +493,9 @@
      "pais": "EE. UU.",
      "dato": "Nóminas no agrícolas",
      "imp": 3,
-     "prev": "94K",
+     "prev": "92K",
      "ant": "165K",
-     "lectura": "Por encima de 94K: negativo para el oro. Por debajo: favorable.",
+     "lectura": "Por encima de 92K: negativo para el oro. Por debajo: favorable.",
      "usd": true,
      "signo": -1
     },
@@ -533,19 +533,19 @@
      "signo": -1
     }
    ],
-   "mejor": "Salario por hora m/m por debajo de 0,3%; Nóminas no agrícolas por debajo de 94K; Tasa de desempleo por encima de 4,1%",
-   "peor": "Salario por hora m/m por encima de 0,3%; Nóminas no agrícolas por encima de 94K; Tasa de desempleo por debajo de 4,1%",
+   "mejor": "Salario por hora m/m por debajo de 0,3%; Nóminas no agrícolas por debajo de 92K; Tasa de desempleo por encima de 4,1%",
+   "peor": "Salario por hora m/m por encima de 0,3%; Nóminas no agrícolas por encima de 92K; Tasa de desempleo por debajo de 4,1%",
    "regla": "Si salen mixtos, manda Nóminas no agrícolas. Después, confirma con la reacción del dólar y del bono a 10 años."
   }
  ],
  "calendario_ok": true,
  "vivo": {
-  "precio": 3676.10009765625,
-  "fecha": "2026-12-01",
+  "precio": 3649.0,
+  "fecha": "2026-12-02",
   "semana_max": 3731.300048828125,
-  "semana_min": 3613.10009765625,
+  "semana_min": 3594.800048828125,
   "semana_apertura": 3684.10009765625
  },
- "generado": "2026-12-01T05:01-05:00",
+ "generado": "2026-12-02T05:10-05:00",
  "modo": "diario"
 }
