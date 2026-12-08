@@ -391,6 +391,17 @@
    "titulo": "Official Cash Rate (Nueva Zelanda) y RBNZ Monetary Policy Statement (Nueva Zelan",
    "eventos": [
     {
+     "hora": "09:30",
+     "pais": "EE. UU.",
+     "dato": "Habla Treasury Sec Bessent",
+     "imp": 2,
+     "prev": "",
+     "ant": "",
+     "lectura": "Tono duro (más subidas) presiona al oro. Tono prudente lo apoya.",
+     "usd": true,
+     "signo": 0
+    },
+    {
      "hora": "20:00",
      "pais": "Nueva Zelanda",
      "dato": "Official Cash Rate (Nueva Zelanda)",
@@ -665,12 +676,12 @@
  ],
  "calendario_ok": true,
  "vivo": {
-  "precio": 3812.39990234375,
+  "precio": 3783.60009765625,
   "fecha": "2026-12-08",
   "semana_max": 3847.800048828125,
   "semana_min": 3771.60009765625,
   "semana_apertura": 3825.60009765625
  },
- "generado": "2026-12-08T02:10-05:00",
+ "generado": "2026-12-08T18:08-05:00",
  "modo": "diario"
 }
