@@ -676,12 +676,12 @@
  ],
  "calendario_ok": true,
  "vivo": {
-  "precio": 3783.60009765625,
-  "fecha": "2026-12-08",
+  "precio": 3781.699951171875,
+  "fecha": "2026-12-09",
   "semana_max": 3847.800048828125,
-  "semana_min": 3771.60009765625,
+  "semana_min": 3760.5,
   "semana_apertura": 3825.60009765625
  },
- "generado": "2026-12-08T18:08-05:00",
+ "generado": "2026-12-09T00:57-05:00",
  "modo": "diario"
 }
