@@ -113,7 +113,7 @@
    "alcanzable": true,
    "fuerza": 1,
    "tag": "Soporte inmediato",
-   "tocado": false
+   "tocado": true
   },
   {
    "lo": 3650.0,
@@ -402,15 +402,15 @@
      "pais": "EE. UU.",
      "dato": "IPP m/m",
      "imp": 3,
-     "prev": "-0,2%",
+     "prev": "-0,1%",
      "ant": "0,3%",
-     "lectura": "Por encima de -0,2%: negativo para el oro. Por debajo: favorable.",
+     "lectura": "Por encima de -0,1%: negativo para el oro. Por debajo: favorable.",
      "usd": true,
      "signo": -1
     }
    ],
-   "mejor": "IPP subyacente m/m por debajo de 0,2%; IPP m/m por debajo de -0,2%",
-   "peor": "IPP subyacente m/m por encima de 0,2%; IPP m/m por encima de -0,2%",
+   "mejor": "IPP subyacente m/m por debajo de 0,2%; IPP m/m por debajo de -0,1%",
+   "peor": "IPP subyacente m/m por encima de 0,2%; IPP m/m por encima de -0,1%",
    "regla": "Si salen mixtos, manda IPP subyacente m/m. Después, confirma con la reacción del dólar y del bono a 10 años."
   },
   {
@@ -469,7 +469,7 @@
      "pais": "Australia",
      "dato": "Employment Change (Australia)",
      "imp": 3,
-     "prev": "20,5K",
+     "prev": "23,0K",
      "ant": "-43,5K",
      "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
      "usd": false,
@@ -514,7 +514,7 @@
      "pais": "Reino Unido",
      "dato": "MPC Official Bank Rate Votes (Reino Unido)",
      "imp": 3,
-     "prev": "6-0-3",
+     "prev": "5-0-4",
      "ant": "9-0-0",
      "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
      "usd": false,
@@ -558,9 +558,9 @@
      "pais": "EE. UU.",
      "dato": "Índice Fed de Filadelfia",
      "imp": 2,
-     "prev": "11,8",
+     "prev": "12,3",
      "ant": "6,3",
-     "lectura": "Por encima de 11,8: negativo para el oro. Por debajo: favorable.",
+     "lectura": "Por encima de 12,3: negativo para el oro. Por debajo: favorable.",
      "usd": true,
      "signo": -1
     },
@@ -650,12 +650,12 @@
  ],
  "calendario_ok": true,
  "vivo": {
-  "precio": 3717.60009765625,
-  "fecha": "2026-12-14",
+  "precio": 3719.699951171875,
+  "fecha": "2026-12-15",
   "semana_max": 3770.5,
-  "semana_min": 3708.60009765625,
+  "semana_min": 3673.300048828125,
   "semana_apertura": 3756.300048828125
  },
- "generado": "2026-12-14T04:44-05:00",
+ "generado": "2026-12-15T04:31-05:00",
  "modo": "diario"
 }
