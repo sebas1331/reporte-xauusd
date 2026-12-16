@@ -125,7 +125,7 @@
    "alcanzable": true,
    "fuerza": 2,
    "tag": "Soporte",
-   "tocado": false
+   "tocado": true
   },
   {
    "lo": 3594.8,
@@ -469,7 +469,7 @@
      "pais": "Australia",
      "dato": "Employment Change (Australia)",
      "imp": 3,
-     "prev": "23,0K",
+     "prev": "21,5K",
      "ant": "-43,5K",
      "lectura": "Contexto global. Afecta al oro sobre todo a través del dólar.",
      "usd": false,
@@ -650,12 +650,12 @@
  ],
  "calendario_ok": true,
  "vivo": {
-  "precio": 3673.60009765625,
+  "precio": 3669.5,
   "fecha": "2026-12-16",
   "semana_max": 3770.5,
-  "semana_min": 3667.699951171875,
+  "semana_min": 3632.699951171875,
   "semana_apertura": 3756.300048828125
  },
- "generado": "2026-12-16T04:32-05:00",
+ "generado": "2026-12-16T15:48-05:00",
  "modo": "diario"
 }
