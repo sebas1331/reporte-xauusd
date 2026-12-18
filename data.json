@@ -576,7 +576,7 @@
      "signo": 0
     },
     {
-     "hora": "22:30",
+     "hora": "21:53",
      "pais": "Japón",
      "dato": "Decisión de tipos del BoJ (Japón)",
      "imp": 3,
@@ -587,7 +587,7 @@
      "signo": 0
     },
     {
-     "hora": "22:30",
+     "hora": "21:53",
      "pais": "Japón",
      "dato": "Monetary Policy Statement (Japón)",
      "imp": 3,
@@ -650,12 +650,12 @@
  ],
  "calendario_ok": true,
  "vivo": {
-  "precio": 3708.39990234375,
-  "fecha": "2026-12-17",
+  "precio": 3665.39990234375,
+  "fecha": "2026-12-18",
   "semana_max": 3770.5,
   "semana_min": 3632.699951171875,
   "semana_apertura": 3756.300048828125
  },
- "generado": "2026-12-17T19:50-05:00",
+ "generado": "2026-12-18T12:24-05:00",
  "modo": "diario"
 }
