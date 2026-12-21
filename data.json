@@ -113,7 +113,7 @@
    "alcanzable": true,
    "fuerza": 1,
    "tag": "Soporte inmediato",
-   "tocado": false
+   "tocado": true
   },
   {
    "lo": 3633,
@@ -125,7 +125,7 @@
    "alcanzable": true,
    "fuerza": 2,
    "tag": "Soporte",
-   "tocado": false
+   "tocado": true
   },
   {
    "lo": 3425,
@@ -565,11 +565,12 @@
  ],
  "calendario_ok": true,
  "vivo": {
-  "precio": 3704.5,
-  "fecha": "2026-12-20",
-  "semana_max": null,
-  "semana_min": null
+  "precio": 3633.10009765625,
+  "fecha": "2026-12-21",
+  "semana_max": 3708.0,
+  "semana_min": 3628.800048828125,
+  "semana_apertura": 3677.89990234375
  },
- "generado": "2026-12-20T19:49-05:00",
- "modo": "semanal"
+ "generado": "2026-12-21T15:49-05:00",
+ "modo": "diario"
 }
