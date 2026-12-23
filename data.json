@@ -565,12 +565,12 @@
  ],
  "calendario_ok": true,
  "vivo": {
-  "precio": 3615.60009765625,
-  "fecha": "2026-12-22",
+  "precio": 3618.10009765625,
+  "fecha": "2026-12-23",
   "semana_max": 3708.0,
-  "semana_min": 3583.89990234375,
+  "semana_min": 3581.60009765625,
   "semana_apertura": 3677.89990234375
  },
- "generado": "2026-12-22T20:30-05:00",
+ "generado": "2026-12-23T13:41-05:00",
  "modo": "diario"
 }
