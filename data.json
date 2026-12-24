@@ -413,7 +413,7 @@
      "signo": -1
     },
     {
-     "hora": "20:05",
+     "hora": "22:44",
      "pais": "Japón",
      "dato": "Habla BOJ Gov Ueda (Japón)",
      "imp": 3,
@@ -565,12 +565,12 @@
  ],
  "calendario_ok": true,
  "vivo": {
-  "precio": 3622.60009765625,
-  "fecha": "2026-12-23",
+  "precio": 3646.800048828125,
+  "fecha": "2026-12-24",
   "semana_max": 3708.0,
   "semana_min": 3581.60009765625,
   "semana_apertura": 3677.89990234375
  },
- "generado": "2026-12-23T20:37-05:00",
+ "generado": "2026-12-24T13:20-05:00",
  "modo": "diario"
 }
